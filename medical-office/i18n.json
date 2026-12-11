@@ -1,0 +1,627 @@
+{
+  "en": {
+    "lang_label": "English",
+    "nav_services": "Treatments",
+    "nav_approach": "Approach",
+    "nav_reviews": "Reviews",
+    "nav_faq": "FAQ",
+    "nav_contact": "Contact",
+    "menu": "Menu",
+    "cta_book": "Book Consultation",
+    "cta_whatsapp": "WhatsApp Us",
+    "cta_call": "Call Practice",
+    "default_city": "Your City",
+    "default_hours": "Mon – Fri: 9:00 AM – 6:30 PM · Sat: By Appointment",
+    "default_address": "Central Medical District",
+    "badge_verified": "Board-Certified Care",
+    "trust_1_val": "15+ yrs",
+    "trust_1_lbl": "Clinical Expertise",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "Patient Satisfaction",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Confidential Care",
+    "hero_card_title": "Private Patient Concierge",
+    "hero_card_status": "Accepting New Consultations",
+    "hero_card_note": "Personalized diagnostic assessment and transparent treatment plan tailored to your goals.",
+    "services_eyebrow": "Clinical Specialties",
+    "services_cta": "Inquire about this treatment",
+    "journey_eyebrow": "Patient Experience",
+    "journey_title": "A Calm, Structured Path from First Visit to Recovery",
+    "step_1_title": "1. Confidential Consultation",
+    "step_1_desc": "In-depth clinical evaluation, listening carefully to your expectations, medical history, and lifestyle.",
+    "step_2_title": "2. Tailored Medical Plan",
+    "step_2_desc": "Clear explanation of recommended options, expected outcomes, recovery timeline, and transparent quote.",
+    "step_3_title": "3. Dedicated Follow-Up",
+    "step_3_desc": "Attentive post-treatment monitoring with direct access to our clinical team at every stage.",
+    "reviews_eyebrow": "Patient Testimonials",
+    "reviews_title": "Trusted by Patients Seeking Natural, Lasting Results",
+    "faq_eyebrow": "Common Questions",
+    "faq_title": "Everything You Need to Know Before Your Visit",
+    "contact_eyebrow": "Schedule Your Visit",
+    "contact_title": "Request a Private Consultation",
+    "contact_sub": "Leave your details below and our coordination team will confirm your preferred appointment slot promptly.",
+    "label_name": "Full Name",
+    "label_phone": "Phone or WhatsApp",
+    "label_email": "Email Address",
+    "label_service": "Area of Interest",
+    "label_message": "Notes or Preferred Timing",
+    "hint_phone": "Include country code for WhatsApp replies.",
+    "opt_general": "General Consultation",
+    "btn_submit": "Request Appointment",
+    "err_name": "Please enter your full name.",
+    "err_phone": "Please enter a valid phone number.",
+    "err_email": "Please enter a valid email address.",
+    "form_success_prefix": "Thank you! Your consultation request for",
+    "form_success_suffix": "is ready. Our team will reach out shortly, or continue directly on WhatsApp.",
+    "btn_continue_wa": "Continue on WhatsApp",
+    "info_phone": "Direct Phone",
+    "info_location": "Location",
+    "info_hours": "Consultation Hours",
+    "info_email": "Patient Desk",
+    "footer_note": "Medical information on this page is for general educational purposes and does not replace an individualized clinical consultation.",
+    "rights": "All rights reserved.",
+    "default_biz": "CareFirst Medical Office",
+    "specialty_tag": "Private Medical Office & Patient Care",
+    "hero_title": "Attentive, Unhurried Medical Care Built Around You",
+    "hero_sub": "Comprehensive consultations, preventive screenings, and coordinated follow-up in a welcoming, modern medical office.",
+    "services_title": "Medical Services & Consultations",
+    "services": [
+      [
+        "Comprehensive Consultations",
+        "Unhurried appointments focused on accurate diagnosis, listening, and clear explanations."
+      ],
+      [
+        "Preventive Health Checkups",
+        "Annual physicals, cardiovascular risk screening, and tailored wellness assessments."
+      ],
+      [
+        "Chronic Condition Management",
+        "Structured long-term care plans with regular monitoring and medication optimization."
+      ],
+      [
+        "Minor In-Office Procedures",
+        "Safe, sterile outpatient medical procedures handled comfortably on site."
+      ],
+      [
+        "Lab & Diagnostic Coordination",
+        "Fast blood work interpretation, imaging referrals, and clear result reviews."
+      ],
+      [
+        "Same-Week & Follow-Up Visits",
+        "Accessible scheduling for urgent non-emergency concerns and continuity of care."
+      ]
+    ],
+    "reviews": [
+      [
+        "David H.",
+        "Rare to find a medical office where the doctor genuinely takes time to explain everything clearly."
+      ],
+      [
+        "Marie C.",
+        "Punctual appointments, spotless examination rooms, and very responsive staff."
+      ],
+      [
+        "Omar S.",
+        "Coordinated my lab tests and follow-up seamlessly. Truly reassuring care."
+      ]
+    ],
+    "faqs": [
+      [
+        "How do I book my first appointment?",
+        "Use the consultation form below, call our office directly, or message us on WhatsApp for prompt scheduling."
+      ],
+      [
+        "What should I bring to my visit?",
+        "Please bring your ID, health insurance details if applicable, current medications list, and any recent test results."
+      ],
+      [
+        "Are new patients currently accepted?",
+        "Yes, we welcome new patients and strive to offer appointments within the same week."
+      ],
+      [
+        "How are test results shared?",
+        "Results are reviewed carefully by your physician and communicated confidentially with clear next steps."
+      ]
+    ]
+  },
+  "fr": {
+    "lang_label": "Français",
+    "nav_services": "Soins & Actes",
+    "nav_approach": "Approche",
+    "nav_reviews": "Avis Patients",
+    "nav_faq": "Questions",
+    "nav_contact": "Contact",
+    "menu": "Menu",
+    "cta_book": "Prendre Rendez-Vous",
+    "cta_whatsapp": "WhatsApp",
+    "cta_call": "Appeler le Cabinet",
+    "default_city": "Votre Ville",
+    "default_hours": "Lun – Ven : 9h00 – 18h30 · Sam : Sur Rendez-Vous",
+    "default_address": "Quartier Médical Central",
+    "badge_verified": "Prise en Charge Certifiée",
+    "trust_1_val": "15+ ans",
+    "trust_1_lbl": "Expertise Clinique",
+    "trust_2_val": "4,9 / 5",
+    "trust_2_lbl": "Satisfaction Patients",
+    "trust_3_val": "100 %",
+    "trust_3_lbl": "Confidentialité",
+    "hero_card_title": "Accueil & Conciergerie Patients",
+    "hero_card_status": "Nouvelles Consultations Ouvertes",
+    "hero_card_note": "Bilan clinique personnalisé et protocole sur mesure adapté à votre anatomie et vos objectifs.",
+    "services_eyebrow": "Domaines d'Expertise",
+    "services_cta": "Demander un avis",
+    "journey_eyebrow": "Parcours Patient",
+    "journey_title": "Un Accompagnement Serein de la Première Consultation au Suivi",
+    "step_1_title": "1. Consultation Confidentielle",
+    "step_1_desc": "Examen clinique complet et écoute attentive de vos attentes, antécédents et objectifs.",
+    "step_2_title": "2. Protocole Sur Mesure",
+    "step_2_desc": "Explication claire des options indiquées, des résultats attendus, des suites et d'un devis transparent.",
+    "step_3_title": "3. Suivi Post-Acte Attentif",
+    "step_3_desc": "Accompagnement personnalisé après l'intervention avec accès direct à l'équipe médicale.",
+    "reviews_eyebrow": "Témoignages Patients",
+    "reviews_title": "La Confiance de Patients Attachés à des Résultats Naturels",
+    "faq_eyebrow": "Questions Fréquentes",
+    "faq_title": "Préparer Votre Consultation en Toute Sérénité",
+    "contact_eyebrow": "Rendez-Vous",
+    "contact_title": "Demander une Consultation Privée",
+    "contact_sub": "Complétez ce formulaire et notre secrétariat confirmera rapidement votre créneau.",
+    "label_name": "Nom complet",
+    "label_phone": "Téléphone ou WhatsApp",
+    "label_email": "Adresse e-mail",
+    "label_service": "Motif de consultation",
+    "label_message": "Précisions ou disponibilités",
+    "hint_phone": "Indiquez votre indicatif si vous souhaitez une réponse WhatsApp.",
+    "opt_general": "Consultation générale",
+    "btn_submit": "Envoyer ma demande",
+    "err_name": "Veuillez renseigner votre nom complet.",
+    "err_phone": "Veuillez indiquer un numéro de téléphone valide.",
+    "err_email": "Veuillez saisir une adresse e-mail valide.",
+    "form_success_prefix": "Merci ! Votre demande de rendez-vous auprès de",
+    "form_success_suffix": "est prête. Notre secrétariat vous recontactera rapidement, ou poursuivez sur WhatsApp.",
+    "btn_continue_wa": "Poursuivre sur WhatsApp",
+    "info_phone": "Téléphone Direct",
+    "info_location": "Adresse",
+    "info_hours": "Horaires d'Ouverture",
+    "info_email": "Secrétariat",
+    "footer_note": "Les informations présentées ont une portée informative générale et ne remplacent pas une consultation médicale personnalisée.",
+    "rights": "Tous droits réservés.",
+    "default_biz": "Cabinet Médical Privé",
+    "specialty_tag": "Cabinet Médical & Soins Personnalisés",
+    "hero_title": "Une Médecine Attentive, Moderne et Centrée sur le Patient",
+    "hero_sub": "Consultations approfondies, bilans préventifs et suivi médical coordonné dans un cabinet accueillant et accessible.",
+    "services_title": "Consultations & Actes Médicaux",
+    "services": [
+      [
+        "Consultations Complètes",
+        "Temps d'écoute dédié pour un diagnostic précis et des explications claires."
+      ],
+      [
+        "Bilans de Prévention",
+        "Examens de santé périodiques, dépistages et accompagnement préventif personnalisé."
+      ],
+      [
+        "Suivi des Pathologies Chroniques",
+        "Prise en charge régulière et ajustement thérapeutique adapté à votre quotidien."
+      ],
+      [
+        "Petits Actes au Cabinet",
+        "Gestes techniques courants réalisés dans des conditions strictes d'asepsie."
+      ],
+      [
+        "Coordination Bilans & Imagerie",
+        "Prescription, lecture rapide des analyses et orientation vers des spécialistes si besoin."
+      ],
+      [
+        "Rendez-Vous Rapides & Suivi",
+        "Créneaux dédiés aux motifs semi-urgents et continuité des soins."
+      ]
+    ],
+    "reviews": [
+      [
+        "David H.",
+        "Un cabinet où le médecin prend vraiment le temps d'écouter et d'expliquer chaque étape."
+      ],
+      [
+        "Marie C.",
+        "Ponctualité, hygiène irréprochable et accueil très bienveillant."
+      ],
+      [
+        "Omar S.",
+        "Suivi médical rigoureux et secrétariat très réactif."
+      ]
+    ],
+    "faqs": [
+      [
+        "Comment prendre un premier rendez-vous ?",
+        "Par téléphone, WhatsApp ou via le formulaire de demande en ligne ci-dessous."
+      ],
+      [
+        "Quels documents apporter en consultation ?",
+        "Votre pièce d'identité, vos ordonnances en cours et vos derniers examens ou analyses."
+      ],
+      [
+        "Acceptez-vous de nouveaux patients ?",
+        "Oui, le cabinet accueille de nouveaux patients selon les disponibilités de la semaine."
+      ],
+      [
+        "Comment se déroule le suivi des résultats d'analyses ?",
+        "Chaque bilan est interprété par le praticien qui vous informe de la conduite à tenir."
+      ]
+    ]
+  },
+  "ar": {
+    "lang_label": "العربية",
+    "nav_services": "الخدمات",
+    "nav_approach": "منهجنا",
+    "nav_reviews": "آراء المرضى",
+    "nav_faq": "الأسئلة الشائعة",
+    "nav_contact": "تواصل معنا",
+    "menu": "القائمة",
+    "cta_book": "احجز استشارة",
+    "cta_whatsapp": "واتساب مباشر",
+    "cta_call": "اتصل بالعيادة",
+    "default_city": "مدينتك",
+    "default_hours": "الإثنين – الجمعة: 9:00 صباحاً – 6:30 مساءً · السبت: بموعد مسبق",
+    "default_address": "المنطقة الطبية المركزية",
+    "badge_verified": "رعاية طبية معتمدة",
+    "trust_1_val": "+15 عاماً",
+    "trust_1_lbl": "خبرة سريرية",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "رضا المراجعين",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "سرية تامة",
+    "hero_card_title": "تنسيق المواعيد والاستشارات",
+    "hero_card_status": "نستقبل الحجوزات الجديدة",
+    "hero_card_note": "تقييم طبي دقيق وخطة علاجية شفافة مصممة خصيصاً لتحقيق أفضل النتائج بأعلى معايير الأمان.",
+    "services_eyebrow": "التخصصات والخدمات",
+    "services_cta": "استفسر عن هذا الإجراء",
+    "journey_eyebrow": "رحلة المريض",
+    "journey_title": "رعاية منظمة وهادئة من الاستشارة الأولى حتى التعافي التام",
+    "step_1_title": "1. استشارة طبية سرية",
+    "step_1_desc": "فحص دقيق واستماع متأنٍ لتطلعاتك وتاريخك الصحي لتحديد الخيار الأنسب لحالتك.",
+    "step_2_title": "2. خطة علاجية واضحة",
+    "step_2_desc": "شرح مفصل للخيارات الطبية والنتائج المتوقعة وفترة التعافي والتكلفة بكل شفافية.",
+    "step_3_title": "3. متابعة مستمرة بعد العلاج",
+    "step_3_desc": "مرافقة طبية دقيقة بعد الإجراء مع تواصل مباشر مع فريقنا لضمان راحتك وسلامتك.",
+    "reviews_eyebrow": "شهادات المراجعين",
+    "reviews_title": "ثقة المراجعين الباحثين عن نتائج طبيعية وآمنة",
+    "faq_eyebrow": "الأسئلة الشائعة",
+    "faq_title": "كل ما تحتاج معرفته قبل زيارتك",
+    "contact_eyebrow": "حجز موعد",
+    "contact_title": "اطلب استشارة خاصة الآن",
+    "contact_sub": "اترك بياناتك وسيتواصل معك فريق التنسيق لتأكيد الموعد المناسب لك بسرعة.",
+    "label_name": "الاسم الكامل",
+    "label_phone": "رقم الهاتف أو واتساب",
+    "label_email": "البريد الإلكتروني",
+    "label_service": "نوع الاستشارة المطلوبة",
+    "label_message": "ملاحظات أو الوقت المفضل",
+    "hint_phone": "يرجى إدخال رمز الدولة للرد عبر واتساب.",
+    "opt_general": "استشارة عامة",
+    "btn_submit": "إرسال طلب الحجز",
+    "err_name": "يرجى إدخال الاسم الكامل.",
+    "err_phone": "يرجى إدخال رقم هاتف صحيح.",
+    "err_email": "يرجى إدخال بريد إلكتروني صحيح.",
+    "form_success_prefix": "شكراً لك! طلب الاستشارة لدى",
+    "form_success_suffix": "جاهز. سيتواصل معك فريقنا قريباً، أو يمكنك المتابعة مباشرة عبر واتساب.",
+    "btn_continue_wa": "المتابعة عبر واتساب",
+    "info_phone": "الهاتف المباشر",
+    "info_location": "الموقع",
+    "info_hours": "ساعات العمل",
+    "info_email": "مكتب المرضى",
+    "footer_note": "المعلومات الطبية الواردة هنا للتثقيف العام فقط ولا تغني عن الاستشارة الطبية الفردية المباشرة.",
+    "rights": "جميع الحقوق محفوظة.",
+    "default_biz": "العيادة الطبية المتخصصة",
+    "specialty_tag": "عيادة طبية خاصة ورعاية متكاملة",
+    "hero_title": "رعاية طبية دقيقة وهادئة تضع صحتك في المقام الأول",
+    "hero_sub": "استشارات شاملة، فحوصات وقائية، ومتابعة طبية منظمة في عيادة حديثة ومريحة.",
+    "services_title": "الخدمات والاستشارات الطبية",
+    "services": [
+      [
+        "استشارات طبية شاملة",
+        "وقت كافٍ للفحص الدقيق والاستماع وشرح التشخيص بوضوح."
+      ],
+      [
+        "الفحوصات الوقائية الدورية",
+        "فحص شامل للصحة العامة وتقييم عوامل الخطر والوقاية المبكرة."
+      ],
+      [
+        "متابعة الحالات المزمنة",
+        "خطط علاجية منتظمة ومتابعة دقيقة لضبط العلاج بأمان."
+      ],
+      [
+        "إجراءات طبية بسيطة بالعيادة",
+        "تنفيذ الإجراءات اليومية في بيئة معقمة ومريحة."
+      ],
+      [
+        "تنسيق التحاليل والأشعة",
+        "قراءة سريعة لنتائج المختبر والتنسيق مع التخصصات المساندة."
+      ],
+      [
+        "مواعيد سريعة للمتابعة",
+        "تنظيم مرن للمواعيد لضمان استمرارية الرعاية الصحية."
+      ]
+    ],
+    "reviews": [
+      [
+        "داود ح.",
+        "من النادر أن تجد عيادة يمنح فيها الطبيب كل هذا الوقت للشرح والاهتمام."
+      ],
+      [
+        "مريم س.",
+        "دقة في المواعيد ونظافة عالية وتعامل راقٍ من جميع أفراد الفريق."
+      ],
+      [
+        "عمر ش.",
+        "متابعة ممتازة لنتائج الفحوصات وتواصل سريع."
+      ]
+    ],
+    "faqs": [
+      [
+        "كيف أحجز موعدي الأول؟",
+        "يمكنك الحجز عبر النموذج أدناه أو الاتصال المباشر أو مراسلتنا عبر واتساب."
+      ],
+      [
+        "ماذا أحضر معي عند الزيارة؟",
+        "الهوية، قائمة الأدوية الحالية، وأي تحاليل أو تقارير طبية حديثة."
+      ],
+      [
+        "هل تستقبل العيادة مرضى جدداً؟",
+        "نعم، نرحب بالمرضى الجدد ونوفر مواعيد قريبة خلال الأسبوع."
+      ],
+      [
+        "كيف يتم استلام نتائج التحاليل؟",
+        "يراجع الطبيب النتائج بعناية ويبلغك بالتوصيات الطبية بكل سرية."
+      ]
+    ]
+  },
+  "es": {
+    "lang_label": "Español",
+    "nav_services": "Tratamientos",
+    "nav_approach": "Enfoque",
+    "nav_reviews": "Testimonios",
+    "nav_faq": "Preguntas",
+    "nav_contact": "Contacto",
+    "menu": "Menú",
+    "cta_book": "Pedir Cita",
+    "cta_whatsapp": "WhatsApp",
+    "cta_call": "Llamar a la Clínica",
+    "default_city": "Tu Ciudad",
+    "default_hours": "Lun – Vie: 9:00 – 18:30 · Sáb: Con Cita Previa",
+    "default_address": "Distrito Médico Central",
+    "badge_verified": "Atención Médica Certificada",
+    "trust_1_val": "15+ años",
+    "trust_1_lbl": "Experiencia Clínica",
+    "trust_2_val": "4,9 / 5",
+    "trust_2_lbl": "Satisfacción",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Confidencialidad",
+    "hero_card_title": "Atención Personalizada al Paciente",
+    "hero_card_status": "Nuevas Consultas Disponibles",
+    "hero_card_note": "Valoración clínica detallada y plan terapéutico transparente adaptado a tus objetivos.",
+    "services_eyebrow": "Especialidades Clínicas",
+    "services_cta": "Consultar este tratamiento",
+    "journey_eyebrow": "Experiencia del Paciente",
+    "journey_title": "Un Proceso Claro y Seguro desde la Primera Visita hasta tu Recuperación",
+    "step_1_title": "1. Consulta Confidencial",
+    "step_1_desc": "Evaluación médica exhaustiva escuchando tus expectativas, historial clínico y estilo de vida.",
+    "step_2_title": "2. Plan Médico a Medida",
+    "step_2_desc": "Explicación honesta de las opciones indicadas, resultados esperados, recuperación y presupuesto claro.",
+    "step_3_title": "3. Seguimiento Dedicado",
+    "step_3_desc": "Acompañamiento cercano tras cada procedimiento con contacto directo con nuestro equipo médico.",
+    "reviews_eyebrow": "Opiniones de Pacientes",
+    "reviews_title": "La Confianza de Quienes Buscan Resultados Naturales y Seguros",
+    "faq_eyebrow": "Preguntas Frecuentes",
+    "faq_title": "Todo lo que Debes Saber Antes de tu Consulta",
+    "contact_eyebrow": "Reserva tu Visita",
+    "contact_title": "Solicita una Consulta Privada",
+    "contact_sub": "Déjanos tus datos y nuestro equipo de coordinación confirmará tu horario preferido.",
+    "label_name": "Nombre completo",
+    "label_phone": "Teléfono o WhatsApp",
+    "label_email": "Correo electrónico",
+    "label_service": "Motivo de consulta",
+    "label_message": "Comentarios u horario preferido",
+    "hint_phone": "Incluye prefijo internacional para respuesta por WhatsApp.",
+    "opt_general": "Consulta general",
+    "btn_submit": "Solicitar Cita",
+    "err_name": "Por favor, introduce tu nombre completo.",
+    "err_phone": "Por favor, introduce un teléfono válido.",
+    "err_email": "Por favor, introduce un correo electrónico válido.",
+    "form_success_prefix": "¡Gracias! Tu solicitud de consulta con",
+    "form_success_suffix": "está lista. Nuestro equipo te contactará pronto o puedes continuar por WhatsApp.",
+    "btn_continue_wa": "Continuar por WhatsApp",
+    "info_phone": "Teléfono Directo",
+    "info_location": "Ubicación",
+    "info_hours": "Horario de Consulta",
+    "info_email": "Atención al Paciente",
+    "footer_note": "La información médica publicada tiene fines informativos generales y no sustituye una valoración clínica individual.",
+    "rights": "Todos los derechos reservados.",
+    "default_biz": "Consultorio Médico Privado",
+    "specialty_tag": "Atención Médica Personalizada y Preventiva",
+    "hero_title": "Cuidado Médico Cercano, Claro y Sin Prisas",
+    "hero_sub": "Consultas integrales, chequeos preventivos y seguimiento coordinado en un consultorio moderno y acogedor.",
+    "services_title": "Servicios Médicos Disponibles",
+    "services": [
+      [
+        "Consultas Médicas Integrales",
+        "Tiempo dedicado para escuchar, diagnosticar con rigor y resolver cada duda."
+      ],
+      [
+        "Chequeos Preventivos",
+        "Revisiones periódicas y evaluación temprana de factores de riesgo."
+      ],
+      [
+        "Control de Enfermedades Crónicas",
+        "Planes de seguimiento estructurados y ajuste personalizado de tratamientos."
+      ],
+      [
+        "Procedimientos Ambulatorios",
+        "Intervenciones menores en consulta bajo estrictas medidas de higiene."
+      ],
+      [
+        "Análisis y Pruebas Diagnósticas",
+        "Interpretación rápida de analíticas y coordinación con especialistas."
+      ],
+      [
+        "Citas Ágiles y Seguimiento",
+        "Disponibilidad semanal para consultas preferentes y continuidad asistencial."
+      ]
+    ],
+    "reviews": [
+      [
+        "David H.",
+        "Da gusto encontrar una consulta donde te escuchan con calma y explican todo con claridad."
+      ],
+      [
+        "María C.",
+        "Puntualidad, instalaciones impecables y un trato muy humano."
+      ],
+      [
+        "Omar S.",
+        "Excelente coordinación de mis análisis y revisiones."
+      ]
+    ],
+    "faqs": [
+      [
+        "¿Cómo solicito mi primera cita?",
+        "A través del formulario, por teléfono directo o mediante WhatsApp."
+      ],
+      [
+        "¿Qué debo llevar a la consulta?",
+        "Documento de identidad, medicación actual e informes o analíticas recientes."
+      ],
+      [
+        "¿Aceptan nuevos pacientes?",
+        "Sí, recibimos nuevos pacientes con citas disponibles esta misma semana."
+      ],
+      [
+        "¿Cómo se comunican los resultados?",
+        "El médico revisa cada resultado y te indica los pasos a seguir de forma confidencial."
+      ]
+    ]
+  },
+  "vi": {
+    "lang_label": "Tiếng Việt",
+    "nav_services": "Dịch vụ",
+    "nav_approach": "Quy trình",
+    "nav_reviews": "Đánh giá",
+    "nav_faq": "Hỏi đáp",
+    "nav_contact": "Liên hệ",
+    "menu": "Menu",
+    "cta_book": "Đặt Lịch Tư Vấn",
+    "cta_whatsapp": "Nhắn WhatsApp",
+    "cta_call": "Gọi Trực Tiếp",
+    "default_city": "Thành phố của bạn",
+    "default_hours": "Thứ 2 – Thứ 6: 09:00 – 18:30 · Thứ 7: Theo lịch hẹn",
+    "default_address": "Khu Y tế Trung tâm",
+    "badge_verified": "Chăm Sóc Chuẩn Y Khoa",
+    "trust_1_val": "15+ năm",
+    "trust_1_lbl": "Kinh Nghiệm Lâm Sàng",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "Mức Độ Hài Lòng",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Bảo Mật Thông Tin",
+    "hero_card_title": "Hỗ Trợ Đặt Lịch Riêng Tư",
+    "hero_card_status": "Đang Nhận Lịch Thăm Khám Mới",
+    "hero_card_note": "Thăm khám chuyên sâu và phác đồ điều trị minh bạch, cá nhân hóa theo từng thể trạng.",
+    "services_eyebrow": "Chuyên Môn Nổi Bật",
+    "services_cta": "Tìm hiểu dịch vụ này",
+    "journey_eyebrow": "Trải Nghiệm Khách Hàng",
+    "journey_title": "Quy Trình Y Khoa Rõ Ràng Từ Thăm Khám Đến Hồi Phục",
+    "step_1_title": "1. Thăm Khám Riêng Tư",
+    "step_1_desc": "Đánh giá lâm sàng kỹ lưỡng, lắng nghe mong muốn, tiền sử y khoa và mục tiêu của bạn.",
+    "step_2_title": "2. Phác Đồ Cá Nhân Hóa",
+    "step_2_desc": "Tư vấn rõ ràng phương pháp phù hợp, kết quả kỳ vọng, thời gian hồi phục và chi phí minh bạch.",
+    "step_3_title": "3. Theo Dõi Tận Tâm",
+    "step_3_desc": "Chăm sóc hậu thủ thuật sát sao với kênh liên hệ trực tiếp cùng đội ngũ chuyên môn.",
+    "reviews_eyebrow": "Phản Hồi Khách Hàng",
+    "reviews_title": "Được Tin Chọn Nhờ Sự Tận Tâm Và Kết Quả Tự Nhiên",
+    "faq_eyebrow": "Câu Hỏi Thường Gặp",
+    "faq_title": "Thông Tin Cần Biết Trước Khi Thăm Khám",
+    "contact_eyebrow": "Đặt Lịch Hẹn",
+    "contact_title": "Đăng Ký Tư Vấn Riêng Tư",
+    "contact_sub": "Để lại thông tin bên dưới, bộ phận điều phối sẽ xác nhận khung giờ thuận tiện nhất cho bạn.",
+    "label_name": "Họ và tên",
+    "label_phone": "Số điện thoại / WhatsApp",
+    "label_email": "Địa chỉ email",
+    "label_service": "Dịch vụ quan tâm",
+    "label_message": "Ghi chú hoặc khung giờ mong muốn",
+    "hint_phone": "Vui lòng kèm mã vùng nếu muốn nhận phản hồi qua WhatsApp.",
+    "opt_general": "Tư vấn tổng quát",
+    "btn_submit": "Gửi Yêu Cầu Đặt Lịch",
+    "err_name": "Vui lòng nhập họ và tên của bạn.",
+    "err_phone": "Vui lòng nhập số điện thoại hợp lệ.",
+    "err_email": "Vui lòng nhập địa chỉ email hợp lệ.",
+    "form_success_prefix": "Cảm ơn bạn! Yêu cầu đặt lịch tại",
+    "form_success_suffix": "đã sẵn sàng. Đội ngũ sẽ liên hệ sớm hoặc bạn có thể nhắn trực tiếp qua WhatsApp.",
+    "btn_continue_wa": "Tiếp tục qua WhatsApp",
+    "info_phone": "Hotline Trực Tiếp",
+    "info_location": "Địa Chỉ",
+    "info_hours": "Giờ Làm Việc",
+    "info_email": "Bộ Phận Tiếp Nhận",
+    "footer_note": "Thông tin y khoa trên trang mang tính tham khảo chung và không thay thế buổi thăm khám trực tiếp với bác sĩ.",
+    "rights": "Bảo lưu mọi quyền.",
+    "default_biz": "Phòng Khám Y Khoa Tư Nhân",
+    "specialty_tag": "Phòng Khám Y Khoa & Chăm Sóc Sức Khỏe",
+    "hero_title": "Chăm Sóc Y Khoa Tận Tâm, Chuẩn Xác Và Không Vội Vã",
+    "hero_sub": "Thăm khám toàn diện, tầm soát dự phòng và theo dõi sức khỏe liên tục trong không gian phòng khám hiện đại.",
+    "services_title": "Dịch Vụ Thăm Khám Tại Phòng Khám",
+    "services": [
+      [
+        "Thăm Khám Chuyên Sâu",
+        "Lắng nghe kỹ lưỡng, chẩn đoán chuẩn xác và giải thích dễ hiểu."
+      ],
+      [
+        "Kiểm Tra Sức Khỏe Định Kỳ",
+        "Tầm soát tổng quát và đánh giá nguy cơ sớm theo độ tuổi."
+      ],
+      [
+        "Quản Lý Bệnh Lý Mạn Tính",
+        "Theo dõi dài hạn và điều chỉnh phác đồ phù hợp nhịp sống hàng ngày."
+      ],
+      [
+        "Thủ Thuật Ngoại Trú Nhẹ Nhàng",
+        "Thực hiện an toàn, vô khuẩn ngay tại phòng khám."
+      ],
+      [
+        "Đọc Kết Quả Xét Nghiệm & Chẩn Đoán",
+        "Tư vấn nhanh kết quả cận lâm sàng và kết nối chuyên khoa khi cần."
+      ],
+      [
+        "Đặt Lịch Linh Hoạt Trong Tuần",
+        "Hỗ trợ khám sớm và theo dõi sát sao sau điều trị."
+      ]
+    ],
+    "reviews": [
+      [
+        "Đức Huy",
+        "Bác sĩ khám rất kỹ, giải thích cặn kẽ từng chỉ số nên mình cực kỳ yên tâm."
+      ],
+      [
+        "Mai Chi",
+        "Đúng giờ hẹn, phòng khám sạch sẽ và lễ tân hỗ trợ rất nhiệt tình."
+      ],
+      [
+        "Quốc Bảo",
+        "Theo dõi kết quả xét nghiệm và nhắc lịch tái khám chu đáo."
+      ]
+    ],
+    "faqs": [
+      [
+        "Tôi đặt lịch khám lần đầu bằng cách nào?",
+        "Bạn có thể điền biểu mẫu bên dưới, gọi điện trực tiếp hoặc nhắn WhatsApp."
+      ],
+      [
+        "Cần mang theo gì khi đến khám?",
+        "Giấy tờ tùy thân, danh sách thuốc đang dùng và kết quả xét nghiệm gần nhất nếu có."
+      ],
+      [
+        "Phòng khám có tiếp nhận bệnh nhân mới không?",
+        "Có, chúng tôi luôn sẵn sàng đón tiếp và sắp lịch sớm trong tuần."
+      ],
+      [
+        "Kết quả xét nghiệm được thông báo thế nào?",
+        "Bác sĩ trực tiếp xem xét và trao đổi hướng xử trí bảo mật với bạn."
+      ]
+    ]
+  }
+}
