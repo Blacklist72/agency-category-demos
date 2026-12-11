@@ -1,0 +1,627 @@
+{
+  "en": {
+    "lang_label": "English",
+    "nav_services": "Treatments",
+    "nav_approach": "Approach",
+    "nav_reviews": "Reviews",
+    "nav_faq": "FAQ",
+    "nav_contact": "Contact",
+    "menu": "Menu",
+    "cta_book": "Book Consultation",
+    "cta_whatsapp": "WhatsApp Us",
+    "cta_call": "Call Practice",
+    "default_city": "Your City",
+    "default_hours": "Mon – Fri: 9:00 AM – 6:30 PM · Sat: By Appointment",
+    "default_address": "Central Medical District",
+    "badge_verified": "Board-Certified Care",
+    "trust_1_val": "15+ yrs",
+    "trust_1_lbl": "Clinical Expertise",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "Patient Satisfaction",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Confidential Care",
+    "hero_card_title": "Private Patient Concierge",
+    "hero_card_status": "Accepting New Consultations",
+    "hero_card_note": "Personalized diagnostic assessment and transparent treatment plan tailored to your goals.",
+    "services_eyebrow": "Clinical Specialties",
+    "services_cta": "Inquire about this treatment",
+    "journey_eyebrow": "Patient Experience",
+    "journey_title": "A Calm, Structured Path from First Visit to Recovery",
+    "step_1_title": "1. Confidential Consultation",
+    "step_1_desc": "In-depth clinical evaluation, listening carefully to your expectations, medical history, and lifestyle.",
+    "step_2_title": "2. Tailored Medical Plan",
+    "step_2_desc": "Clear explanation of recommended options, expected outcomes, recovery timeline, and transparent quote.",
+    "step_3_title": "3. Dedicated Follow-Up",
+    "step_3_desc": "Attentive post-treatment monitoring with direct access to our clinical team at every stage.",
+    "reviews_eyebrow": "Patient Testimonials",
+    "reviews_title": "Trusted by Patients Seeking Natural, Lasting Results",
+    "faq_eyebrow": "Common Questions",
+    "faq_title": "Everything You Need to Know Before Your Visit",
+    "contact_eyebrow": "Schedule Your Visit",
+    "contact_title": "Request a Private Consultation",
+    "contact_sub": "Leave your details below and our coordination team will confirm your preferred appointment slot promptly.",
+    "label_name": "Full Name",
+    "label_phone": "Phone or WhatsApp",
+    "label_email": "Email Address",
+    "label_service": "Area of Interest",
+    "label_message": "Notes or Preferred Timing",
+    "hint_phone": "Include country code for WhatsApp replies.",
+    "opt_general": "General Consultation",
+    "btn_submit": "Request Appointment",
+    "err_name": "Please enter your full name.",
+    "err_phone": "Please enter a valid phone number.",
+    "err_email": "Please enter a valid email address.",
+    "form_success_prefix": "Thank you! Your consultation request for",
+    "form_success_suffix": "is ready. Our team will reach out shortly, or continue directly on WhatsApp.",
+    "btn_continue_wa": "Continue on WhatsApp",
+    "info_phone": "Direct Phone",
+    "info_location": "Location",
+    "info_hours": "Consultation Hours",
+    "info_email": "Patient Desk",
+    "footer_note": "Medical information on this page is for general educational purposes and does not replace an individualized clinical consultation.",
+    "rights": "All rights reserved.",
+    "default_biz": "Specialist Surgical Practice",
+    "specialty_tag": "Board-Certified Surgical Practice",
+    "hero_title": "Precision Surgery Backed by Clear Guidance and Attentive Recovery",
+    "hero_sub": "Minimally invasive techniques, accredited surgical hospital privileges, and direct surgeon-led follow-up from consultation to full recovery.",
+    "services_title": "Surgical Expertise & Care Standards",
+    "services": [
+      [
+        "Minimally Invasive Procedures",
+        "Modern surgical approaches engineered to minimize trauma, scarring, and downtime."
+      ],
+      [
+        "Comprehensive Pre-Op Assessment",
+        "Detailed clinical and imaging review ensuring every indication is justified and clear."
+      ],
+      [
+        "Accredited Hospital Surgery",
+        "Procedures performed in leading accredited surgical suites with dedicated anesthesia teams."
+      ],
+      [
+        "Outpatient & Ambulatory Surgery",
+        "Streamlined same-day surgical pathways whenever clinically appropriate."
+      ],
+      [
+        "Direct Post-Operative Follow-Up",
+        "Structured healing checks led directly by your operating surgeon."
+      ],
+      [
+        "Surgical Second Opinions",
+        "Independent, evidence-based review of recommended operations and conservative alternatives."
+      ]
+    ],
+    "reviews": [
+      [
+        "Olivier C.",
+        "Calm, methodical, and completely transparent about risks and recovery. Everything went smoothly."
+      ],
+      [
+        "Mélanie P.",
+        "Seeing the surgeon directly at every post-op checkup made recovery stress-free."
+      ],
+      [
+        "Youssef B.",
+        "Clear diagnosis and truly modern minimally invasive technique."
+      ]
+    ],
+    "faqs": [
+      [
+        "Will my consultation surgeon also perform my procedure?",
+        "Yes. Your consulting surgeon leads your entire pathway—pre-op planning, operation, and post-operative follow-up."
+      ],
+      [
+        "Are conservative non-surgical options evaluated first?",
+        "Always. Surgery is recommended only when it offers the clearest benefit for your health or goals."
+      ],
+      [
+        "How are post-operative questions handled?",
+        "You receive clear written recovery guidance and a direct coordination contact for any post-op question."
+      ],
+      [
+        "Can I request a surgical second opinion?",
+        "Yes. Please bring prior imaging, operative notes, or specialist letters for a thorough review."
+      ]
+    ]
+  },
+  "fr": {
+    "lang_label": "Français",
+    "nav_services": "Soins & Actes",
+    "nav_approach": "Approche",
+    "nav_reviews": "Avis Patients",
+    "nav_faq": "Questions",
+    "nav_contact": "Contact",
+    "menu": "Menu",
+    "cta_book": "Prendre Rendez-Vous",
+    "cta_whatsapp": "WhatsApp",
+    "cta_call": "Appeler le Cabinet",
+    "default_city": "Votre Ville",
+    "default_hours": "Lun – Ven : 9h00 – 18h30 · Sam : Sur Rendez-Vous",
+    "default_address": "Quartier Médical Central",
+    "badge_verified": "Prise en Charge Certifiée",
+    "trust_1_val": "15+ ans",
+    "trust_1_lbl": "Expertise Clinique",
+    "trust_2_val": "4,9 / 5",
+    "trust_2_lbl": "Satisfaction Patients",
+    "trust_3_val": "100 %",
+    "trust_3_lbl": "Confidentialité",
+    "hero_card_title": "Accueil & Conciergerie Patients",
+    "hero_card_status": "Nouvelles Consultations Ouvertes",
+    "hero_card_note": "Bilan clinique personnalisé et protocole sur mesure adapté à votre anatomie et vos objectifs.",
+    "services_eyebrow": "Domaines d'Expertise",
+    "services_cta": "Demander un avis",
+    "journey_eyebrow": "Parcours Patient",
+    "journey_title": "Un Accompagnement Serein de la Première Consultation au Suivi",
+    "step_1_title": "1. Consultation Confidentielle",
+    "step_1_desc": "Examen clinique complet et écoute attentive de vos attentes, antécédents et objectifs.",
+    "step_2_title": "2. Protocole Sur Mesure",
+    "step_2_desc": "Explication claire des options indiquées, des résultats attendus, des suites et d'un devis transparent.",
+    "step_3_title": "3. Suivi Post-Acte Attentif",
+    "step_3_desc": "Accompagnement personnalisé après l'intervention avec accès direct à l'équipe médicale.",
+    "reviews_eyebrow": "Témoignages Patients",
+    "reviews_title": "La Confiance de Patients Attachés à des Résultats Naturels",
+    "faq_eyebrow": "Questions Fréquentes",
+    "faq_title": "Préparer Votre Consultation en Toute Sérénité",
+    "contact_eyebrow": "Rendez-Vous",
+    "contact_title": "Demander une Consultation Privée",
+    "contact_sub": "Complétez ce formulaire et notre secrétariat confirmera rapidement votre créneau.",
+    "label_name": "Nom complet",
+    "label_phone": "Téléphone ou WhatsApp",
+    "label_email": "Adresse e-mail",
+    "label_service": "Motif de consultation",
+    "label_message": "Précisions ou disponibilités",
+    "hint_phone": "Indiquez votre indicatif si vous souhaitez une réponse WhatsApp.",
+    "opt_general": "Consultation générale",
+    "btn_submit": "Envoyer ma demande",
+    "err_name": "Veuillez renseigner votre nom complet.",
+    "err_phone": "Veuillez indiquer un numéro de téléphone valide.",
+    "err_email": "Veuillez saisir une adresse e-mail valide.",
+    "form_success_prefix": "Merci ! Votre demande de rendez-vous auprès de",
+    "form_success_suffix": "est prête. Notre secrétariat vous recontactera rapidement, ou poursuivez sur WhatsApp.",
+    "btn_continue_wa": "Poursuivre sur WhatsApp",
+    "info_phone": "Téléphone Direct",
+    "info_location": "Adresse",
+    "info_hours": "Horaires d'Ouverture",
+    "info_email": "Secrétariat",
+    "footer_note": "Les informations présentées ont une portée informative générale et ne remplacent pas une consultation médicale personnalisée.",
+    "rights": "Tous droits réservés.",
+    "default_biz": "Cabinet de Chirurgie Spécialisée",
+    "specialty_tag": "Chirurgie Spécialisée & Mini-Invasive",
+    "hero_title": "Rigueur Chirurgicale, Clarté Médicale et Suivi Attentif",
+    "hero_sub": "Techniques mini-invasives modernes, interventions en clinique accréditée et suivi assuré directement par votre chirurgien.",
+    "services_title": "Expertise Chirurgicale & Prise en Charge",
+    "services": [
+      [
+        "Chirurgie Mini-Invasive",
+        "Approches modernes visant à limiter le traumatisme tissulaire et accélérer la récupération."
+      ],
+      [
+        "Bilan Pré-Opératoire Approfondi",
+        "Analyse clinique et d'imagerie complète pour valider une indication claire et pertinente."
+      ],
+      [
+        "Interventions en Plateau Accrédité",
+        "Blocs opératoires certifiés avec équipe d'anesthésie expérimentée."
+      ],
+      [
+        "Chirurgie Ambulatoire",
+        "Parcours optimisés permettant un retour confortable à domicile le jour même lorsque indiqué."
+      ],
+      [
+        "Suivi Post-Opératoire Direct",
+        "Contrôles de cicatrisation et d'évolution réalisés par le chirurgien qui vous a opéré."
+      ],
+      [
+        "Second Avis Chirurgical",
+        "Évaluation indépendante et objective d'une indication opératoire ou d'alternatives."
+      ]
+    ],
+    "reviews": [
+      [
+        "Olivier C.",
+        "Calme, méthodique et parfaitement transparent sur les bénéfices comme sur la convalescence."
+      ],
+      [
+        "Mélanie P.",
+        "Être suivie directement par son chirurgien après l'intervention est extrêmement rassurant."
+      ],
+      [
+        "Youssef B.",
+        "Diagnostic précis et technique moderne aux suites très simples."
+      ]
+    ],
+    "faqs": [
+      [
+        "Le chirurgien vu en consultation réalise-t-il l'intervention ?",
+        "Oui, un seul praticien assure votre consultation, votre opération et votre suivi post-opératoire."
+      ],
+      [
+        "Les alternatives non chirurgicales sont-elles étudiées ?",
+        "Toujours. L'acte chirurgical n'est proposé que lorsqu'il représente la meilleure option."
+      ],
+      [
+        "Comment joindre l'équipe après l'intervention ?",
+        "Vous disposez de consignes écrites claires et d'un contact dédié en cas de question."
+      ],
+      [
+        "Puis-je venir pour un second avis chirurgical ?",
+        "Bien sûr, apportez vos examens d'imagerie et comptes rendus médicaux."
+      ]
+    ]
+  },
+  "ar": {
+    "lang_label": "العربية",
+    "nav_services": "الخدمات",
+    "nav_approach": "منهجنا",
+    "nav_reviews": "آراء المرضى",
+    "nav_faq": "الأسئلة الشائعة",
+    "nav_contact": "تواصل معنا",
+    "menu": "القائمة",
+    "cta_book": "احجز استشارة",
+    "cta_whatsapp": "واتساب مباشر",
+    "cta_call": "اتصل بالعيادة",
+    "default_city": "مدينتك",
+    "default_hours": "الإثنين – الجمعة: 9:00 صباحاً – 6:30 مساءً · السبت: بموعد مسبق",
+    "default_address": "المنطقة الطبية المركزية",
+    "badge_verified": "رعاية طبية معتمدة",
+    "trust_1_val": "+15 عاماً",
+    "trust_1_lbl": "خبرة سريرية",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "رضا المراجعين",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "سرية تامة",
+    "hero_card_title": "تنسيق المواعيد والاستشارات",
+    "hero_card_status": "نستقبل الحجوزات الجديدة",
+    "hero_card_note": "تقييم طبي دقيق وخطة علاجية شفافة مصممة خصيصاً لتحقيق أفضل النتائج بأعلى معايير الأمان.",
+    "services_eyebrow": "التخصصات والخدمات",
+    "services_cta": "استفسر عن هذا الإجراء",
+    "journey_eyebrow": "رحلة المريض",
+    "journey_title": "رعاية منظمة وهادئة من الاستشارة الأولى حتى التعافي التام",
+    "step_1_title": "1. استشارة طبية سرية",
+    "step_1_desc": "فحص دقيق واستماع متأنٍ لتطلعاتك وتاريخك الصحي لتحديد الخيار الأنسب لحالتك.",
+    "step_2_title": "2. خطة علاجية واضحة",
+    "step_2_desc": "شرح مفصل للخيارات الطبية والنتائج المتوقعة وفترة التعافي والتكلفة بكل شفافية.",
+    "step_3_title": "3. متابعة مستمرة بعد العلاج",
+    "step_3_desc": "مرافقة طبية دقيقة بعد الإجراء مع تواصل مباشر مع فريقنا لضمان راحتك وسلامتك.",
+    "reviews_eyebrow": "شهادات المراجعين",
+    "reviews_title": "ثقة المراجعين الباحثين عن نتائج طبيعية وآمنة",
+    "faq_eyebrow": "الأسئلة الشائعة",
+    "faq_title": "كل ما تحتاج معرفته قبل زيارتك",
+    "contact_eyebrow": "حجز موعد",
+    "contact_title": "اطلب استشارة خاصة الآن",
+    "contact_sub": "اترك بياناتك وسيتواصل معك فريق التنسيق لتأكيد الموعد المناسب لك بسرعة.",
+    "label_name": "الاسم الكامل",
+    "label_phone": "رقم الهاتف أو واتساب",
+    "label_email": "البريد الإلكتروني",
+    "label_service": "نوع الاستشارة المطلوبة",
+    "label_message": "ملاحظات أو الوقت المفضل",
+    "hint_phone": "يرجى إدخال رمز الدولة للرد عبر واتساب.",
+    "opt_general": "استشارة عامة",
+    "btn_submit": "إرسال طلب الحجز",
+    "err_name": "يرجى إدخال الاسم الكامل.",
+    "err_phone": "يرجى إدخال رقم هاتف صحيح.",
+    "err_email": "يرجى إدخال بريد إلكتروني صحيح.",
+    "form_success_prefix": "شكراً لك! طلب الاستشارة لدى",
+    "form_success_suffix": "جاهز. سيتواصل معك فريقنا قريباً، أو يمكنك المتابعة مباشرة عبر واتساب.",
+    "btn_continue_wa": "المتابعة عبر واتساب",
+    "info_phone": "الهاتف المباشر",
+    "info_location": "الموقع",
+    "info_hours": "ساعات العمل",
+    "info_email": "مكتب المرضى",
+    "footer_note": "المعلومات الطبية الواردة هنا للتثقيف العام فقط ولا تغني عن الاستشارة الطبية الفردية المباشرة.",
+    "rights": "جميع الحقوق محفوظة.",
+    "default_biz": "عيادة الجراحة المتخصصة",
+    "specialty_tag": "جراحة متخصصة وتقنيات طفيفة التوغل",
+    "hero_title": "دقة جراحية عالية بإرشاد طبي واضح ومتابعة مباشرة حتى الشفاء",
+    "hero_sub": "تقنيات حديثة طفيفة التوغل، عمليات في مستشفيات معتمدة، وإشراف مباشر من الجراح في كل مرحلة.",
+    "services_title": "الخبرات الجراحية ومعايير الرعاية",
+    "services": [
+      [
+        "الجراحة طفيفة التوغل",
+        "أساليب حديثة لتقليل الندبات وتسريع العودة للحياة اليومية."
+      ],
+      [
+        "التقييم الشامل قبل العملية",
+        "مراجعة دقيقة للفحوصات والأشعة لضمان وضوح الخطة الجراحية."
+      ],
+      [
+        "عمليات في مراكز معتمدة",
+        "تنفيذ الإجراءات في غرف عمليات مجهزة بأعلى معايير الأمان."
+      ],
+      [
+        "جراحة اليوم الواحد",
+        "مسارات ميسرة تتيح العودة للمنزل بأمان في نفس اليوم متى كان ذلك مناسباً."
+      ],
+      [
+        "متابعة مباشرة بعد العملية",
+        "فحوصات منتظمة للتعافي بإشراف الجراح نفسه."
+      ],
+      [
+        "الرأي الجراحي الثاني",
+        "تقييم موضوعي ومستقل للخيارات الجراحية والبدائل التحفظية."
+      ]
+    ],
+    "reviews": [
+      [
+        "أوليفييه س.",
+        "هدوء واحترافية وشفافية كاملة حول كل تفاصيل العملية وفترة التعافي."
+      ],
+      [
+        "ميلاني ب.",
+        "المتابعة المباشرة مع الجراح بعد العملية منحتني راحة كبيرة."
+      ],
+      [
+        "يوسف ب.",
+        "تشخيص واضح وتقنية حديثة بأقل قدر من الانزعاج."
+      ]
+    ],
+    "faqs": [
+      [
+        "هل الجراح الذي ألتقيه في الاستشارة هو من يجري العملية؟",
+        "نعم، يشرف الجراح نفسه على الاستشارة والتخطيط والعملية والمتابعة."
+      ],
+      [
+        "هل يتم بحث الحلول غير الجراحية أولاً؟",
+        "دائماً، لا نوصي بالجراحة إلا عندما تكون الخيار الأفضل لحالتك."
+      ],
+      [
+        "كيف يتم التواصل عند وجود استفسار بعد العملية؟",
+        "تحصل على تعليمات مكتوبة واضحة ورقم تنسيق مباشر لأي استفسار."
+      ],
+      [
+        "هل يمكن حجز موعد لرأي جراحي ثانٍ؟",
+        "نعم، يرجى إحضار الأشعة والتقارير السابقة لمراجعتها بدقة."
+      ]
+    ]
+  },
+  "es": {
+    "lang_label": "Español",
+    "nav_services": "Tratamientos",
+    "nav_approach": "Enfoque",
+    "nav_reviews": "Testimonios",
+    "nav_faq": "Preguntas",
+    "nav_contact": "Contacto",
+    "menu": "Menú",
+    "cta_book": "Pedir Cita",
+    "cta_whatsapp": "WhatsApp",
+    "cta_call": "Llamar a la Clínica",
+    "default_city": "Tu Ciudad",
+    "default_hours": "Lun – Vie: 9:00 – 18:30 · Sáb: Con Cita Previa",
+    "default_address": "Distrito Médico Central",
+    "badge_verified": "Atención Médica Certificada",
+    "trust_1_val": "15+ años",
+    "trust_1_lbl": "Experiencia Clínica",
+    "trust_2_val": "4,9 / 5",
+    "trust_2_lbl": "Satisfacción",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Confidencialidad",
+    "hero_card_title": "Atención Personalizada al Paciente",
+    "hero_card_status": "Nuevas Consultas Disponibles",
+    "hero_card_note": "Valoración clínica detallada y plan terapéutico transparente adaptado a tus objetivos.",
+    "services_eyebrow": "Especialidades Clínicas",
+    "services_cta": "Consultar este tratamiento",
+    "journey_eyebrow": "Experiencia del Paciente",
+    "journey_title": "Un Proceso Claro y Seguro desde la Primera Visita hasta tu Recuperación",
+    "step_1_title": "1. Consulta Confidencial",
+    "step_1_desc": "Evaluación médica exhaustiva escuchando tus expectativas, historial clínico y estilo de vida.",
+    "step_2_title": "2. Plan Médico a Medida",
+    "step_2_desc": "Explicación honesta de las opciones indicadas, resultados esperados, recuperación y presupuesto claro.",
+    "step_3_title": "3. Seguimiento Dedicado",
+    "step_3_desc": "Acompañamiento cercano tras cada procedimiento con contacto directo con nuestro equipo médico.",
+    "reviews_eyebrow": "Opiniones de Pacientes",
+    "reviews_title": "La Confianza de Quienes Buscan Resultados Naturales y Seguros",
+    "faq_eyebrow": "Preguntas Frecuentes",
+    "faq_title": "Todo lo que Debes Saber Antes de tu Consulta",
+    "contact_eyebrow": "Reserva tu Visita",
+    "contact_title": "Solicita una Consulta Privada",
+    "contact_sub": "Déjanos tus datos y nuestro equipo de coordinación confirmará tu horario preferido.",
+    "label_name": "Nombre completo",
+    "label_phone": "Teléfono o WhatsApp",
+    "label_email": "Correo electrónico",
+    "label_service": "Motivo de consulta",
+    "label_message": "Comentarios u horario preferido",
+    "hint_phone": "Incluye prefijo internacional para respuesta por WhatsApp.",
+    "opt_general": "Consulta general",
+    "btn_submit": "Solicitar Cita",
+    "err_name": "Por favor, introduce tu nombre completo.",
+    "err_phone": "Por favor, introduce un teléfono válido.",
+    "err_email": "Por favor, introduce un correo electrónico válido.",
+    "form_success_prefix": "¡Gracias! Tu solicitud de consulta con",
+    "form_success_suffix": "está lista. Nuestro equipo te contactará pronto o puedes continuar por WhatsApp.",
+    "btn_continue_wa": "Continuar por WhatsApp",
+    "info_phone": "Teléfono Directo",
+    "info_location": "Ubicación",
+    "info_hours": "Horario de Consulta",
+    "info_email": "Atención al Paciente",
+    "footer_note": "La información médica publicada tiene fines informativos generales y no sustituye una valoración clínica individual.",
+    "rights": "Todos los derechos reservados.",
+    "default_biz": "Consulta de Cirugía Especializada",
+    "specialty_tag": "Cirugía Especializada y Mínimamente Invasiva",
+    "hero_title": "Precisión Quirúrgica con Información Clara y Recuperación Cuidada",
+    "hero_sub": "Técnicas mínimamente invasivas, quirófanos hospitalarios acreditados y seguimiento directo por tu cirujano.",
+    "services_title": "Especialidad Quirúrgica y Estándares",
+    "services": [
+      [
+        "Procedimientos Mínimamente Invasivos",
+        "Técnicas modernas orientadas a reducir cicatrices y acelerar la recuperación."
+      ],
+      [
+        "Estudio Preoperatorio Riguroso",
+        "Revisión clínica y de imagen para confirmar cada indicación con claridad."
+      ],
+      [
+        "Cirugía en Centros Acreditados",
+        "Intervenciones realizadas en quirófanos de primer nivel con equipo anestésico dedicado."
+      ],
+      [
+        "Cirugía Ambulatoria",
+        "Protocolos ágiles que permiten el alta en el mismo día cuando está indicado."
+      ],
+      [
+        "Seguimiento Postoperatorio Directo",
+        "Revisiones de evolución realizadas directamente por tu cirujano."
+      ],
+      [
+        "Segunda Opinión Quirúrgica",
+        "Valoración objetiva de procedimientos propuestos y alternativas conservadoras."
+      ]
+    ],
+    "reviews": [
+      [
+        "Oliverio C.",
+        "Sereno, metódico y totalmente claro al explicar riesgos y recuperación."
+      ],
+      [
+        "Melania P.",
+        "Tener seguimiento directo con el mismo cirujano dio muchísima tranquilidad."
+      ],
+      [
+        "Yusef B.",
+        "Diagnóstico certero y técnica moderna con excelente recuperación."
+      ]
+    ],
+    "faqs": [
+      [
+        "¿Me operará el mismo cirujano que me atiende en consulta?",
+        "Sí, el mismo cirujano acompaña todo tu proceso desde la consulta hasta el alta."
+      ],
+      [
+        "¿Se valoran primero opciones sin cirugía?",
+        "Siempre; la cirugía se indica únicamente cuando aporta el mayor beneficio."
+      ],
+      [
+        "¿Cómo se atienden las dudas tras la operación?",
+        "Recibes pautas escritas y contacto directo con coordinación ante cualquier consulta."
+      ],
+      [
+        "¿Ofrecen segunda opinión quirúrgica?",
+        "Sí, trae tus informes e imágenes previas para una valoración completa."
+      ]
+    ]
+  },
+  "vi": {
+    "lang_label": "Tiếng Việt",
+    "nav_services": "Dịch vụ",
+    "nav_approach": "Quy trình",
+    "nav_reviews": "Đánh giá",
+    "nav_faq": "Hỏi đáp",
+    "nav_contact": "Liên hệ",
+    "menu": "Menu",
+    "cta_book": "Đặt Lịch Tư Vấn",
+    "cta_whatsapp": "Nhắn WhatsApp",
+    "cta_call": "Gọi Trực Tiếp",
+    "default_city": "Thành phố của bạn",
+    "default_hours": "Thứ 2 – Thứ 6: 09:00 – 18:30 · Thứ 7: Theo lịch hẹn",
+    "default_address": "Khu Y tế Trung tâm",
+    "badge_verified": "Chăm Sóc Chuẩn Y Khoa",
+    "trust_1_val": "15+ năm",
+    "trust_1_lbl": "Kinh Nghiệm Lâm Sàng",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "Mức Độ Hài Lòng",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Bảo Mật Thông Tin",
+    "hero_card_title": "Hỗ Trợ Đặt Lịch Riêng Tư",
+    "hero_card_status": "Đang Nhận Lịch Thăm Khám Mới",
+    "hero_card_note": "Thăm khám chuyên sâu và phác đồ điều trị minh bạch, cá nhân hóa theo từng thể trạng.",
+    "services_eyebrow": "Chuyên Môn Nổi Bật",
+    "services_cta": "Tìm hiểu dịch vụ này",
+    "journey_eyebrow": "Trải Nghiệm Khách Hàng",
+    "journey_title": "Quy Trình Y Khoa Rõ Ràng Từ Thăm Khám Đến Hồi Phục",
+    "step_1_title": "1. Thăm Khám Riêng Tư",
+    "step_1_desc": "Đánh giá lâm sàng kỹ lưỡng, lắng nghe mong muốn, tiền sử y khoa và mục tiêu của bạn.",
+    "step_2_title": "2. Phác Đồ Cá Nhân Hóa",
+    "step_2_desc": "Tư vấn rõ ràng phương pháp phù hợp, kết quả kỳ vọng, thời gian hồi phục và chi phí minh bạch.",
+    "step_3_title": "3. Theo Dõi Tận Tâm",
+    "step_3_desc": "Chăm sóc hậu thủ thuật sát sao với kênh liên hệ trực tiếp cùng đội ngũ chuyên môn.",
+    "reviews_eyebrow": "Phản Hồi Khách Hàng",
+    "reviews_title": "Được Tin Chọn Nhờ Sự Tận Tâm Và Kết Quả Tự Nhiên",
+    "faq_eyebrow": "Câu Hỏi Thường Gặp",
+    "faq_title": "Thông Tin Cần Biết Trước Khi Thăm Khám",
+    "contact_eyebrow": "Đặt Lịch Hẹn",
+    "contact_title": "Đăng Ký Tư Vấn Riêng Tư",
+    "contact_sub": "Để lại thông tin bên dưới, bộ phận điều phối sẽ xác nhận khung giờ thuận tiện nhất cho bạn.",
+    "label_name": "Họ và tên",
+    "label_phone": "Số điện thoại / WhatsApp",
+    "label_email": "Địa chỉ email",
+    "label_service": "Dịch vụ quan tâm",
+    "label_message": "Ghi chú hoặc khung giờ mong muốn",
+    "hint_phone": "Vui lòng kèm mã vùng nếu muốn nhận phản hồi qua WhatsApp.",
+    "opt_general": "Tư vấn tổng quát",
+    "btn_submit": "Gửi Yêu Cầu Đặt Lịch",
+    "err_name": "Vui lòng nhập họ và tên của bạn.",
+    "err_phone": "Vui lòng nhập số điện thoại hợp lệ.",
+    "err_email": "Vui lòng nhập địa chỉ email hợp lệ.",
+    "form_success_prefix": "Cảm ơn bạn! Yêu cầu đặt lịch tại",
+    "form_success_suffix": "đã sẵn sàng. Đội ngũ sẽ liên hệ sớm hoặc bạn có thể nhắn trực tiếp qua WhatsApp.",
+    "btn_continue_wa": "Tiếp tục qua WhatsApp",
+    "info_phone": "Hotline Trực Tiếp",
+    "info_location": "Địa Chỉ",
+    "info_hours": "Giờ Làm Việc",
+    "info_email": "Bộ Phận Tiếp Nhận",
+    "footer_note": "Thông tin y khoa trên trang mang tính tham khảo chung và không thay thế buổi thăm khám trực tiếp với bác sĩ.",
+    "rights": "Bảo lưu mọi quyền.",
+    "default_biz": "Phòng Khám Ngoại Khoa Chuyên Sâu",
+    "specialty_tag": "Phẫu Thuật Chuyên Khoa & Kỹ Thuật Ít Xâm Lấn",
+    "hero_title": "Phẫu Thuật Chuẩn Xác, Tư Vấn Minh Bạch Và Hồi Phục An Toàn",
+    "hero_sub": "Kỹ thuật ít xâm lấn hiện đại, thực hiện tại cơ sở đạt chuẩn bệnh viện và theo dõi trực tiếp bởi chính bác sĩ phẫu thuật.",
+    "services_title": "Chuyên Môn & Tiêu Chuẩn Phẫu Thuật",
+    "services": [
+      [
+        "Phẫu Thuật Ít Xâm Lấn",
+        "Kỹ thuật tiên tiến giảm thiểu sang chấn, hạn chế sẹo và rút ngắn thời gian nghỉ dưỡng."
+      ],
+      [
+        "Đánh Giá Tiền Phẫu Kỹ Lưỡng",
+        "Xem xét đầy đủ lâm sàng và hình ảnh học để đưa chỉ định chính xác."
+      ],
+      [
+        "Phòng Mổ Đạt Chuẩn Kiểm Định",
+        "Thực hiện tại hệ thống bệnh viện liên kết với đội ngũ gây mê chuyên nghiệp."
+      ],
+      [
+        "Phẫu Thuật Trong Ngày",
+        "Quy trình tối ưu cho phép xuất viện an toàn trong ngày khi đủ điều kiện."
+      ],
+      [
+        "Theo Dõi Hậu Phẫu Trực Tiếp",
+        "Chính bác sĩ phẫu thuật trực tiếp tái khám và theo dõi quá trình lành thương."
+      ],
+      [
+        "Tham Vấn Ý Kiến Phẫu Thuật Thứ Hai",
+        "Đánh giá độc lập các chỉ định mổ và phương án điều trị bảo tồn."
+      ]
+    ],
+    "reviews": [
+      [
+        "Minh Trí",
+        "Bác sĩ điềm tĩnh, giải thích rất minh bạch cả lợi ích lẫn quá trình hồi phục."
+      ],
+      [
+        "Phương Thảo",
+        "Được chính bác sĩ mổ theo dõi tái khám từng buổi nên rất yên tâm."
+      ],
+      [
+        "Hoàng Long",
+        "Chẩn đoán chuẩn xác và kỹ thuật ít xâm lấn hồi phục nhanh."
+      ]
+    ],
+    "faqs": [
+      [
+        "Bác sĩ khám tư vấn có trực tiếp phẫu thuật không?",
+        "Có, cùng một bác sĩ sẽ phụ trách xuyên suốt từ thăm khám, phẫu thuật đến tái khám."
+      ],
+      [
+        "Bác sĩ có cân nhắc phương án không mổ trước không?",
+        "Luôn luôn. Phẫu thuật chỉ được đề xuất khi là giải pháp tối ưu nhất cho bạn."
+      ],
+      [
+        "Sau mổ cần hỏi thêm thì liên hệ thế nào?",
+        "Bạn sẽ nhận hướng dẫn chăm sóc chi tiết và kênh liên hệ trực tiếp với đội ngũ."
+      ],
+      [
+        "Tôi có thể xin ý kiến chuyên môn thứ hai không?",
+        "Có, hãy mang theo phim chụp và hồ sơ cũ để được đánh giá toàn diện."
+      ]
+    ]
+  }
+}
