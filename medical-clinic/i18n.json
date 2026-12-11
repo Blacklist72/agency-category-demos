@@ -1,0 +1,627 @@
+{
+  "en": {
+    "lang_label": "English",
+    "nav_services": "Treatments",
+    "nav_approach": "Approach",
+    "nav_reviews": "Reviews",
+    "nav_faq": "FAQ",
+    "nav_contact": "Contact",
+    "menu": "Menu",
+    "cta_book": "Book Consultation",
+    "cta_whatsapp": "WhatsApp Us",
+    "cta_call": "Call Practice",
+    "default_city": "Your City",
+    "default_hours": "Mon – Fri: 9:00 AM – 6:30 PM · Sat: By Appointment",
+    "default_address": "Central Medical District",
+    "badge_verified": "Board-Certified Care",
+    "trust_1_val": "15+ yrs",
+    "trust_1_lbl": "Clinical Expertise",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "Patient Satisfaction",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Confidential Care",
+    "hero_card_title": "Private Patient Concierge",
+    "hero_card_status": "Accepting New Consultations",
+    "hero_card_note": "Personalized diagnostic assessment and transparent treatment plan tailored to your goals.",
+    "services_eyebrow": "Clinical Specialties",
+    "services_cta": "Inquire about this treatment",
+    "journey_eyebrow": "Patient Experience",
+    "journey_title": "A Calm, Structured Path from First Visit to Recovery",
+    "step_1_title": "1. Confidential Consultation",
+    "step_1_desc": "In-depth clinical evaluation, listening carefully to your expectations, medical history, and lifestyle.",
+    "step_2_title": "2. Tailored Medical Plan",
+    "step_2_desc": "Clear explanation of recommended options, expected outcomes, recovery timeline, and transparent quote.",
+    "step_3_title": "3. Dedicated Follow-Up",
+    "step_3_desc": "Attentive post-treatment monitoring with direct access to our clinical team at every stage.",
+    "reviews_eyebrow": "Patient Testimonials",
+    "reviews_title": "Trusted by Patients Seeking Natural, Lasting Results",
+    "faq_eyebrow": "Common Questions",
+    "faq_title": "Everything You Need to Know Before Your Visit",
+    "contact_eyebrow": "Schedule Your Visit",
+    "contact_title": "Request a Private Consultation",
+    "contact_sub": "Leave your details below and our coordination team will confirm your preferred appointment slot promptly.",
+    "label_name": "Full Name",
+    "label_phone": "Phone or WhatsApp",
+    "label_email": "Email Address",
+    "label_service": "Area of Interest",
+    "label_message": "Notes or Preferred Timing",
+    "hint_phone": "Include country code for WhatsApp replies.",
+    "opt_general": "General Consultation",
+    "btn_submit": "Request Appointment",
+    "err_name": "Please enter your full name.",
+    "err_phone": "Please enter a valid phone number.",
+    "err_email": "Please enter a valid email address.",
+    "form_success_prefix": "Thank you! Your consultation request for",
+    "form_success_suffix": "is ready. Our team will reach out shortly, or continue directly on WhatsApp.",
+    "btn_continue_wa": "Continue on WhatsApp",
+    "info_phone": "Direct Phone",
+    "info_location": "Location",
+    "info_hours": "Consultation Hours",
+    "info_email": "Patient Desk",
+    "footer_note": "Medical information on this page is for general educational purposes and does not replace an individualized clinical consultation.",
+    "rights": "All rights reserved.",
+    "default_biz": "Horizon Medical Clinic",
+    "specialty_tag": "Multi-Specialty Medical & Aesthetic Clinic",
+    "hero_title": "Coordinated Multi-Specialty Care Under One Modern Roof",
+    "hero_sub": "Bringing together specialist physicians, advanced diagnostics, and aesthetic medicine with streamlined scheduling and patient-first standards.",
+    "services_title": "Integrated Clinic Departments",
+    "services": [
+      [
+        "Specialist Consultations",
+        "Access experienced physicians across dermatology, internal care, and aesthetic medicine."
+      ],
+      [
+        "Medical Laser & Technology Suite",
+        "CE/FDA-cleared medical platforms for dermatology, vascular, and rejuvenation treatments."
+      ],
+      [
+        "Preventive Diagnostics & Checkups",
+        "Comprehensive health panels and rapid clinical reporting in one coordinated visit."
+      ],
+      [
+        "Outpatient Procedures",
+        "Modern sterile procedure rooms built for comfort, safety, and minimal recovery time."
+      ],
+      [
+        "Aesthetic & Regenerative Medicine",
+        "Evidence-based non-surgical protocols performed strictly by licensed doctors."
+      ],
+      [
+        "Dedicated Patient Coordination",
+        "Multilingual reception ensuring smooth referrals, transparent fees, and timely follow-up."
+      ]
+    ],
+    "reviews": [
+      [
+        "Pauline B.",
+        "Modern, organized, and reassuring. Every department communicates smoothly so you never repeat yourself."
+      ],
+      [
+        "Thomas W.",
+        "Latest diagnostic equipment and genuinely compassionate doctors."
+      ],
+      [
+        "Amina Z.",
+        "Fast booking, clear pricing, and spotless facilities."
+      ]
+    ],
+    "faqs": [
+      [
+        "Can I book multiple specialist consultations in one visit?",
+        "Yes, our coordination desk can align consultations and diagnostics to save you time."
+      ],
+      [
+        "Are all treatments performed by licensed medical professionals?",
+        "Yes. Every consultation, diagnostic test, and laser or medical protocol is physician-led."
+      ],
+      [
+        "Do you provide transparent fee estimates before treatment?",
+        "Always. You receive a clear written breakdown before proceeding with any elective care."
+      ],
+      [
+        "Is urgent same-week scheduling available?",
+        "We reserve daily slots for timely consultations; contact us by phone or WhatsApp for earliest availability."
+      ]
+    ]
+  },
+  "fr": {
+    "lang_label": "Français",
+    "nav_services": "Soins & Actes",
+    "nav_approach": "Approche",
+    "nav_reviews": "Avis Patients",
+    "nav_faq": "Questions",
+    "nav_contact": "Contact",
+    "menu": "Menu",
+    "cta_book": "Prendre Rendez-Vous",
+    "cta_whatsapp": "WhatsApp",
+    "cta_call": "Appeler le Cabinet",
+    "default_city": "Votre Ville",
+    "default_hours": "Lun – Ven : 9h00 – 18h30 · Sam : Sur Rendez-Vous",
+    "default_address": "Quartier Médical Central",
+    "badge_verified": "Prise en Charge Certifiée",
+    "trust_1_val": "15+ ans",
+    "trust_1_lbl": "Expertise Clinique",
+    "trust_2_val": "4,9 / 5",
+    "trust_2_lbl": "Satisfaction Patients",
+    "trust_3_val": "100 %",
+    "trust_3_lbl": "Confidentialité",
+    "hero_card_title": "Accueil & Conciergerie Patients",
+    "hero_card_status": "Nouvelles Consultations Ouvertes",
+    "hero_card_note": "Bilan clinique personnalisé et protocole sur mesure adapté à votre anatomie et vos objectifs.",
+    "services_eyebrow": "Domaines d'Expertise",
+    "services_cta": "Demander un avis",
+    "journey_eyebrow": "Parcours Patient",
+    "journey_title": "Un Accompagnement Serein de la Première Consultation au Suivi",
+    "step_1_title": "1. Consultation Confidentielle",
+    "step_1_desc": "Examen clinique complet et écoute attentive de vos attentes, antécédents et objectifs.",
+    "step_2_title": "2. Protocole Sur Mesure",
+    "step_2_desc": "Explication claire des options indiquées, des résultats attendus, des suites et d'un devis transparent.",
+    "step_3_title": "3. Suivi Post-Acte Attentif",
+    "step_3_desc": "Accompagnement personnalisé après l'intervention avec accès direct à l'équipe médicale.",
+    "reviews_eyebrow": "Témoignages Patients",
+    "reviews_title": "La Confiance de Patients Attachés à des Résultats Naturels",
+    "faq_eyebrow": "Questions Fréquentes",
+    "faq_title": "Préparer Votre Consultation en Toute Sérénité",
+    "contact_eyebrow": "Rendez-Vous",
+    "contact_title": "Demander une Consultation Privée",
+    "contact_sub": "Complétez ce formulaire et notre secrétariat confirmera rapidement votre créneau.",
+    "label_name": "Nom complet",
+    "label_phone": "Téléphone ou WhatsApp",
+    "label_email": "Adresse e-mail",
+    "label_service": "Motif de consultation",
+    "label_message": "Précisions ou disponibilités",
+    "hint_phone": "Indiquez votre indicatif si vous souhaitez une réponse WhatsApp.",
+    "opt_general": "Consultation générale",
+    "btn_submit": "Envoyer ma demande",
+    "err_name": "Veuillez renseigner votre nom complet.",
+    "err_phone": "Veuillez indiquer un numéro de téléphone valide.",
+    "err_email": "Veuillez saisir une adresse e-mail valide.",
+    "form_success_prefix": "Merci ! Votre demande de rendez-vous auprès de",
+    "form_success_suffix": "est prête. Notre secrétariat vous recontactera rapidement, ou poursuivez sur WhatsApp.",
+    "btn_continue_wa": "Poursuivre sur WhatsApp",
+    "info_phone": "Téléphone Direct",
+    "info_location": "Adresse",
+    "info_hours": "Horaires d'Ouverture",
+    "info_email": "Secrétariat",
+    "footer_note": "Les informations présentées ont une portée informative générale et ne remplacent pas une consultation médicale personnalisée.",
+    "rights": "Tous droits réservés.",
+    "default_biz": "Clinique Médicale Pluridisciplinaire",
+    "specialty_tag": "Clinique Médicale & Esthétique de Pointe",
+    "hero_title": "Des Soins Pluridisciplinaires Coordonnés au Sein d'une Clinique Moderne",
+    "hero_sub": "Médecins spécialistes, plateau technique de dernière génération et parcours patient fluide réunis en un même lieu.",
+    "services_title": "Pôles & Spécialités de la Clinique",
+    "services": [
+      [
+        "Consultations Spécialisées",
+        "Praticiens expérimentés en médecine spécialisée, dermatologie et esthétique médicale."
+      ],
+      [
+        "Plateau Laser & Technologies Médicales",
+        "Équipements certifiés pour les soins dermatologiques, vasculaires et anti-âge."
+      ],
+      [
+        "Bilans & Diagnostics Préventifs",
+        "Check-ups complets et restitution claire lors d'un parcours coordonné."
+      ],
+      [
+        "Salles d'Actes Ambulatoires",
+        "Espaces stériles modernes pensés pour votre confort et votre sécurité."
+      ],
+      [
+        "Médecine Esthétique & Régénérative",
+        "Protocoles non chirurgicaux réalisés exclusivement par des médecins diplômés."
+      ],
+      [
+        "Accueil & Coordination Dédiés",
+        "Secrétariat multilingue, transparence des tarifs et suivi organisé."
+      ]
+    ],
+    "reviews": [
+      [
+        "Pauline B.",
+        "Clinique moderne et parfaitement organisée. La coordination entre spécialistes est remarquable."
+      ],
+      [
+        "Thomas W.",
+        "Équipements de pointe et médecins très à l'écoute."
+      ],
+      [
+        "Amina Z.",
+        "Prise de rendez-vous rapide, transparence totale et locaux impeccables."
+      ]
+    ],
+    "faqs": [
+      [
+        "Puis-je regrouper plusieurs rendez-vous sur la même journée ?",
+        "Oui, notre équipe de coordination optimise votre planning selon vos besoins."
+      ],
+      [
+        "Tous les actes sont-ils réalisés par des médecins ?",
+        "Oui, chaque protocole médical ou laser est encadré et pratiqué par un praticien qualifié."
+      ],
+      [
+        "Un devis est-il remis avant les soins ?",
+        "Systématiquement, un devis clair vous est présenté avant tout acte programmé."
+      ],
+      [
+        "Proposez-vous des créneaux rapides ?",
+        "Oui, contactez-nous par téléphone ou WhatsApp pour connaître les disponibilités de la semaine."
+      ]
+    ]
+  },
+  "ar": {
+    "lang_label": "العربية",
+    "nav_services": "الخدمات",
+    "nav_approach": "منهجنا",
+    "nav_reviews": "آراء المرضى",
+    "nav_faq": "الأسئلة الشائعة",
+    "nav_contact": "تواصل معنا",
+    "menu": "القائمة",
+    "cta_book": "احجز استشارة",
+    "cta_whatsapp": "واتساب مباشر",
+    "cta_call": "اتصل بالعيادة",
+    "default_city": "مدينتك",
+    "default_hours": "الإثنين – الجمعة: 9:00 صباحاً – 6:30 مساءً · السبت: بموعد مسبق",
+    "default_address": "المنطقة الطبية المركزية",
+    "badge_verified": "رعاية طبية معتمدة",
+    "trust_1_val": "+15 عاماً",
+    "trust_1_lbl": "خبرة سريرية",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "رضا المراجعين",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "سرية تامة",
+    "hero_card_title": "تنسيق المواعيد والاستشارات",
+    "hero_card_status": "نستقبل الحجوزات الجديدة",
+    "hero_card_note": "تقييم طبي دقيق وخطة علاجية شفافة مصممة خصيصاً لتحقيق أفضل النتائج بأعلى معايير الأمان.",
+    "services_eyebrow": "التخصصات والخدمات",
+    "services_cta": "استفسر عن هذا الإجراء",
+    "journey_eyebrow": "رحلة المريض",
+    "journey_title": "رعاية منظمة وهادئة من الاستشارة الأولى حتى التعافي التام",
+    "step_1_title": "1. استشارة طبية سرية",
+    "step_1_desc": "فحص دقيق واستماع متأنٍ لتطلعاتك وتاريخك الصحي لتحديد الخيار الأنسب لحالتك.",
+    "step_2_title": "2. خطة علاجية واضحة",
+    "step_2_desc": "شرح مفصل للخيارات الطبية والنتائج المتوقعة وفترة التعافي والتكلفة بكل شفافية.",
+    "step_3_title": "3. متابعة مستمرة بعد العلاج",
+    "step_3_desc": "مرافقة طبية دقيقة بعد الإجراء مع تواصل مباشر مع فريقنا لضمان راحتك وسلامتك.",
+    "reviews_eyebrow": "شهادات المراجعين",
+    "reviews_title": "ثقة المراجعين الباحثين عن نتائج طبيعية وآمنة",
+    "faq_eyebrow": "الأسئلة الشائعة",
+    "faq_title": "كل ما تحتاج معرفته قبل زيارتك",
+    "contact_eyebrow": "حجز موعد",
+    "contact_title": "اطلب استشارة خاصة الآن",
+    "contact_sub": "اترك بياناتك وسيتواصل معك فريق التنسيق لتأكيد الموعد المناسب لك بسرعة.",
+    "label_name": "الاسم الكامل",
+    "label_phone": "رقم الهاتف أو واتساب",
+    "label_email": "البريد الإلكتروني",
+    "label_service": "نوع الاستشارة المطلوبة",
+    "label_message": "ملاحظات أو الوقت المفضل",
+    "hint_phone": "يرجى إدخال رمز الدولة للرد عبر واتساب.",
+    "opt_general": "استشارة عامة",
+    "btn_submit": "إرسال طلب الحجز",
+    "err_name": "يرجى إدخال الاسم الكامل.",
+    "err_phone": "يرجى إدخال رقم هاتف صحيح.",
+    "err_email": "يرجى إدخال بريد إلكتروني صحيح.",
+    "form_success_prefix": "شكراً لك! طلب الاستشارة لدى",
+    "form_success_suffix": "جاهز. سيتواصل معك فريقنا قريباً، أو يمكنك المتابعة مباشرة عبر واتساب.",
+    "btn_continue_wa": "المتابعة عبر واتساب",
+    "info_phone": "الهاتف المباشر",
+    "info_location": "الموقع",
+    "info_hours": "ساعات العمل",
+    "info_email": "مكتب المرضى",
+    "footer_note": "المعلومات الطبية الواردة هنا للتثقيف العام فقط ولا تغني عن الاستشارة الطبية الفردية المباشرة.",
+    "rights": "جميع الحقوق محفوظة.",
+    "default_biz": "العيادة الطبية المتعددة التخصصات",
+    "specialty_tag": "مركز طبي وتجميلي متكامل",
+    "hero_title": "رعاية طبية متعددة التخصصات تحت سقف واحد بمعايير حديثة",
+    "hero_sub": "نجمع الأطباء المختصين، أحدث أجهزة التشخيص، والطب التجميلي في تجربة منظمة تركز على راحة المريض.",
+    "services_title": "الأقسام والخدمات المتكاملة",
+    "services": [
+      [
+        "استشارات التخصصات الطبية",
+        "نخبة من الأطباء في الجلدية والطب التخصصي والتجميلي."
+      ],
+      [
+        "قسم الليزر والتقنيات الطبية",
+        "أجهزة طبية معتمدة لعلاجات البشرة والأوعية وتجديد الشباب."
+      ],
+      [
+        "الفحوصات الوقائية والتشخيص",
+        "باقات فحص شاملة وتقارير طبية سريعة ومنظمة."
+      ],
+      [
+        "غرف الإجراءات اليومية",
+        "بيئة معقمة ومريحة لإجراءات اليوم الواحد بأعلى درجات الأمان."
+      ],
+      [
+        "الطب التجميلي والتجديدي",
+        "بروتوكولات غير جراحية ينفذها أطباء مرخصون فقط."
+      ],
+      [
+        "فريق تنسيق متعدد اللغات",
+        "تنظيم سلس للمواعيد وشفافية كاملة في التكاليف والمتابعة."
+      ]
+    ],
+    "reviews": [
+      [
+        "بولين ب.",
+        "عيادة حديثة ومنظمة للغاية، التنسيق بين الأقسام يوفر الكثير من الوقت."
+      ],
+      [
+        "توماس و.",
+        "أحدث أجهزة الفحص وأطباء يتعاملون برقي واهتمام."
+      ],
+      [
+        "أمينة ز.",
+        "سهولة في الحجز، وضوح في الأسعار، ونظافة ممتازة."
+      ]
+    ],
+    "faqs": [
+      [
+        "هل يمكن تنسيق أكثر من استشارة في زيارة واحدة؟",
+        "نعم، ينسق مكتبنا المواعيد والفحوصات لتوفير وقتك."
+      ],
+      [
+        "هل جميع العلاجات بإشراف أطباء مرخصين؟",
+        "نعم، كل استشارة أو إجراء طبي أو ليزر يتم بإشراف مباشر من الأطباء."
+      ],
+      [
+        "هل يتم توضيح التكاليف قبل بدء العلاج؟",
+        "دائماً، نقدم خطة علاجية وتكلفة مكتوبة بوضوح قبل أي إجراء."
+      ],
+      [
+        "هل تتوفر مواعيد قريبة خلال الأسبوع؟",
+        "نعم، تواصل معنا عبر الهاتف أو واتساب لمعرفة أقرب موعد متاح."
+      ]
+    ]
+  },
+  "es": {
+    "lang_label": "Español",
+    "nav_services": "Tratamientos",
+    "nav_approach": "Enfoque",
+    "nav_reviews": "Testimonios",
+    "nav_faq": "Preguntas",
+    "nav_contact": "Contacto",
+    "menu": "Menú",
+    "cta_book": "Pedir Cita",
+    "cta_whatsapp": "WhatsApp",
+    "cta_call": "Llamar a la Clínica",
+    "default_city": "Tu Ciudad",
+    "default_hours": "Lun – Vie: 9:00 – 18:30 · Sáb: Con Cita Previa",
+    "default_address": "Distrito Médico Central",
+    "badge_verified": "Atención Médica Certificada",
+    "trust_1_val": "15+ años",
+    "trust_1_lbl": "Experiencia Clínica",
+    "trust_2_val": "4,9 / 5",
+    "trust_2_lbl": "Satisfacción",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Confidencialidad",
+    "hero_card_title": "Atención Personalizada al Paciente",
+    "hero_card_status": "Nuevas Consultas Disponibles",
+    "hero_card_note": "Valoración clínica detallada y plan terapéutico transparente adaptado a tus objetivos.",
+    "services_eyebrow": "Especialidades Clínicas",
+    "services_cta": "Consultar este tratamiento",
+    "journey_eyebrow": "Experiencia del Paciente",
+    "journey_title": "Un Proceso Claro y Seguro desde la Primera Visita hasta tu Recuperación",
+    "step_1_title": "1. Consulta Confidencial",
+    "step_1_desc": "Evaluación médica exhaustiva escuchando tus expectativas, historial clínico y estilo de vida.",
+    "step_2_title": "2. Plan Médico a Medida",
+    "step_2_desc": "Explicación honesta de las opciones indicadas, resultados esperados, recuperación y presupuesto claro.",
+    "step_3_title": "3. Seguimiento Dedicado",
+    "step_3_desc": "Acompañamiento cercano tras cada procedimiento con contacto directo con nuestro equipo médico.",
+    "reviews_eyebrow": "Opiniones de Pacientes",
+    "reviews_title": "La Confianza de Quienes Buscan Resultados Naturales y Seguros",
+    "faq_eyebrow": "Preguntas Frecuentes",
+    "faq_title": "Todo lo que Debes Saber Antes de tu Consulta",
+    "contact_eyebrow": "Reserva tu Visita",
+    "contact_title": "Solicita una Consulta Privada",
+    "contact_sub": "Déjanos tus datos y nuestro equipo de coordinación confirmará tu horario preferido.",
+    "label_name": "Nombre completo",
+    "label_phone": "Teléfono o WhatsApp",
+    "label_email": "Correo electrónico",
+    "label_service": "Motivo de consulta",
+    "label_message": "Comentarios u horario preferido",
+    "hint_phone": "Incluye prefijo internacional para respuesta por WhatsApp.",
+    "opt_general": "Consulta general",
+    "btn_submit": "Solicitar Cita",
+    "err_name": "Por favor, introduce tu nombre completo.",
+    "err_phone": "Por favor, introduce un teléfono válido.",
+    "err_email": "Por favor, introduce un correo electrónico válido.",
+    "form_success_prefix": "¡Gracias! Tu solicitud de consulta con",
+    "form_success_suffix": "está lista. Nuestro equipo te contactará pronto o puedes continuar por WhatsApp.",
+    "btn_continue_wa": "Continuar por WhatsApp",
+    "info_phone": "Teléfono Directo",
+    "info_location": "Ubicación",
+    "info_hours": "Horario de Consulta",
+    "info_email": "Atención al Paciente",
+    "footer_note": "La información médica publicada tiene fines informativos generales y no sustituye una valoración clínica individual.",
+    "rights": "Todos los derechos reservados.",
+    "default_biz": "Clínica Médica Multidisciplinar",
+    "specialty_tag": "Clínica Médica y Estética Integral",
+    "hero_title": "Atención Multidisciplinar Coordinada en una Clínica Moderna",
+    "hero_sub": "Especialistas médicos, tecnología diagnóstica avanzada y medicina estética unidos para ofrecerte un cuidado ágil y seguro.",
+    "services_title": "Departamentos Integrados",
+    "services": [
+      [
+        "Consultas con Especialistas",
+        "Médicos experimentados en medicina clínica, dermatología y estética médica."
+      ],
+      [
+        "Tecnología Láser Médica",
+        "Plataformas médicas certificadas para tratamientos cutáneos y vasculares."
+      ],
+      [
+        "Chequeos y Diagnóstico Preventivo",
+        "Evaluaciones completas con resultados claros en un circuito ágil."
+      ],
+      [
+        "Salas de Procedimientos",
+        "Instalaciones estériles diseñadas para máxima seguridad y confort."
+      ],
+      [
+        "Medicina Estética y Regenerativa",
+        "Protocolos no quirúrgicos aplicados exclusivamente por médicos."
+      ],
+      [
+        "Coordinación de Pacientes",
+        "Recepción multilingüe, presupuestos transparentes y seguimiento continuo."
+      ]
+    ],
+    "reviews": [
+      [
+        "Pauline B.",
+        "Moderna, organizada y cercana. La coordinación entre departamentos es impecable."
+      ],
+      [
+        "Thomas W.",
+        "Tecnología puntera y médicos que transmiten muchísima confianza."
+      ],
+      [
+        "Amina Z.",
+        "Cita rápida, precios claros e instalaciones impolutas."
+      ]
+    ],
+    "faqs": [
+      [
+        "¿Puedo combinar varias consultas en una sola visita?",
+        "Sí, nuestro equipo coordina tu agenda para aprovechar al máximo cada visita."
+      ],
+      [
+        "¿Todos los tratamientos los realizan médicos?",
+        "Sí, cada consulta y protocolo médico o láser está dirigido por facultativos titulados."
+      ],
+      [
+        "¿Entregan presupuesto previo?",
+        "Siempre proporcionamos un presupuesto detallado por escrito antes de iniciar cualquier procedimiento."
+      ],
+      [
+        "¿Disponen de citas en la misma semana?",
+        "Sí, consúltanos por teléfono o WhatsApp para ver los horarios más próximos."
+      ]
+    ]
+  },
+  "vi": {
+    "lang_label": "Tiếng Việt",
+    "nav_services": "Dịch vụ",
+    "nav_approach": "Quy trình",
+    "nav_reviews": "Đánh giá",
+    "nav_faq": "Hỏi đáp",
+    "nav_contact": "Liên hệ",
+    "menu": "Menu",
+    "cta_book": "Đặt Lịch Tư Vấn",
+    "cta_whatsapp": "Nhắn WhatsApp",
+    "cta_call": "Gọi Trực Tiếp",
+    "default_city": "Thành phố của bạn",
+    "default_hours": "Thứ 2 – Thứ 6: 09:00 – 18:30 · Thứ 7: Theo lịch hẹn",
+    "default_address": "Khu Y tế Trung tâm",
+    "badge_verified": "Chăm Sóc Chuẩn Y Khoa",
+    "trust_1_val": "15+ năm",
+    "trust_1_lbl": "Kinh Nghiệm Lâm Sàng",
+    "trust_2_val": "4.9 / 5",
+    "trust_2_lbl": "Mức Độ Hài Lòng",
+    "trust_3_val": "100%",
+    "trust_3_lbl": "Bảo Mật Thông Tin",
+    "hero_card_title": "Hỗ Trợ Đặt Lịch Riêng Tư",
+    "hero_card_status": "Đang Nhận Lịch Thăm Khám Mới",
+    "hero_card_note": "Thăm khám chuyên sâu và phác đồ điều trị minh bạch, cá nhân hóa theo từng thể trạng.",
+    "services_eyebrow": "Chuyên Môn Nổi Bật",
+    "services_cta": "Tìm hiểu dịch vụ này",
+    "journey_eyebrow": "Trải Nghiệm Khách Hàng",
+    "journey_title": "Quy Trình Y Khoa Rõ Ràng Từ Thăm Khám Đến Hồi Phục",
+    "step_1_title": "1. Thăm Khám Riêng Tư",
+    "step_1_desc": "Đánh giá lâm sàng kỹ lưỡng, lắng nghe mong muốn, tiền sử y khoa và mục tiêu của bạn.",
+    "step_2_title": "2. Phác Đồ Cá Nhân Hóa",
+    "step_2_desc": "Tư vấn rõ ràng phương pháp phù hợp, kết quả kỳ vọng, thời gian hồi phục và chi phí minh bạch.",
+    "step_3_title": "3. Theo Dõi Tận Tâm",
+    "step_3_desc": "Chăm sóc hậu thủ thuật sát sao với kênh liên hệ trực tiếp cùng đội ngũ chuyên môn.",
+    "reviews_eyebrow": "Phản Hồi Khách Hàng",
+    "reviews_title": "Được Tin Chọn Nhờ Sự Tận Tâm Và Kết Quả Tự Nhiên",
+    "faq_eyebrow": "Câu Hỏi Thường Gặp",
+    "faq_title": "Thông Tin Cần Biết Trước Khi Thăm Khám",
+    "contact_eyebrow": "Đặt Lịch Hẹn",
+    "contact_title": "Đăng Ký Tư Vấn Riêng Tư",
+    "contact_sub": "Để lại thông tin bên dưới, bộ phận điều phối sẽ xác nhận khung giờ thuận tiện nhất cho bạn.",
+    "label_name": "Họ và tên",
+    "label_phone": "Số điện thoại / WhatsApp",
+    "label_email": "Địa chỉ email",
+    "label_service": "Dịch vụ quan tâm",
+    "label_message": "Ghi chú hoặc khung giờ mong muốn",
+    "hint_phone": "Vui lòng kèm mã vùng nếu muốn nhận phản hồi qua WhatsApp.",
+    "opt_general": "Tư vấn tổng quát",
+    "btn_submit": "Gửi Yêu Cầu Đặt Lịch",
+    "err_name": "Vui lòng nhập họ và tên của bạn.",
+    "err_phone": "Vui lòng nhập số điện thoại hợp lệ.",
+    "err_email": "Vui lòng nhập địa chỉ email hợp lệ.",
+    "form_success_prefix": "Cảm ơn bạn! Yêu cầu đặt lịch tại",
+    "form_success_suffix": "đã sẵn sàng. Đội ngũ sẽ liên hệ sớm hoặc bạn có thể nhắn trực tiếp qua WhatsApp.",
+    "btn_continue_wa": "Tiếp tục qua WhatsApp",
+    "info_phone": "Hotline Trực Tiếp",
+    "info_location": "Địa Chỉ",
+    "info_hours": "Giờ Làm Việc",
+    "info_email": "Bộ Phận Tiếp Nhận",
+    "footer_note": "Thông tin y khoa trên trang mang tính tham khảo chung và không thay thế buổi thăm khám trực tiếp với bác sĩ.",
+    "rights": "Bảo lưu mọi quyền.",
+    "default_biz": "Phòng Khám Đa Khoa & Thẩm Mỹ",
+    "specialty_tag": "Phòng Khám Y Khoa Đa Chuyên Khoa Hiện Đại",
+    "hero_title": "Chăm Sóc Đa Chuyên Khoa Đồng Bộ Dưới Một Mái Nhà",
+    "hero_sub": "Quy tụ đội ngũ bác sĩ chuyên khoa, thiết bị chẩn đoán tiên tiến và thẩm mỹ y khoa với quy trình đặt lịch tinh gọn.",
+    "services_title": "Các Khoa & Dịch Vụ Tích Hợp",
+    "services": [
+      [
+        "Khám Chuyên Khoa",
+        "Đội ngũ bác sĩ giàu kinh nghiệm về nội khoa, da liễu và thẩm mỹ y khoa."
+      ],
+      [
+        "Trung Tâm Laser & Công Nghệ Y Khoa",
+        "Thiết bị đạt chuẩn quốc tế hỗ trợ điều trị da, sắc tố và trẻ hóa."
+      ],
+      [
+        "Tầm Soát & Chẩn Đoán Sớm",
+        "Gói khám toàn diện, trả kết quả nhanh và tư vấn trực tiếp."
+      ],
+      [
+        "Phòng Thủ Thuật Ngoại Trú",
+        "Môi trường vô trùng hiện đại đảm bảo an toàn và hồi phục nhanh."
+      ],
+      [
+        "Thẩm Mỹ Nội Khoa & Tái Tạo",
+        "Phác đồ không phẫu thuật do bác sĩ có chứng chỉ trực tiếp thực hiện."
+      ],
+      [
+        "Điều Phối Khách Hàng Tận Tâm",
+        "Tiếp đón đa ngôn ngữ, báo giá minh bạch và theo dõi sau khám."
+      ]
+    ],
+    "reviews": [
+      [
+        "Ngọc Hân",
+        "Phòng khám hiện đại, các khoa phối hợp rất nhịp nhàng nên tiết kiệm nhiều thời gian."
+      ],
+      [
+        "Tuấn Kiệt",
+        "Trang thiết bị mới và bác sĩ tư vấn rất tận tình."
+      ],
+      [
+        "Thanh Trúc",
+        "Đặt lịch nhanh, chi phí rõ ràng và không gian sạch đẹp."
+      ]
+    ],
+    "faqs": [
+      [
+        "Tôi có thể gộp nhiều chuyên khoa trong một buổi khám không?",
+        "Có, bộ phận điều phối sẽ sắp xếp lịch khám và xét nghiệm liền mạch cho bạn."
+      ],
+      [
+        "Mọi liệu trình đều do bác sĩ thực hiện chứ?",
+        "Đúng vậy, tất cả quy trình y khoa và công nghệ cao đều do bác sĩ phụ trách."
+      ],
+      [
+        "Có báo giá trước khi điều trị không?",
+        "Luôn minh bạch chi phí bằng văn bản trước khi bạn quyết định thực hiện."
+      ],
+      [
+        "Có lịch khám sớm trong tuần không?",
+        "Có, hãy gọi trực tiếp hoặc nhắn WhatsApp để nhận khung giờ sớm nhất."
+      ]
+    ]
+  }
+}
